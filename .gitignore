@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+
+cmake-build-*/
+build/
+
+.DS_Store
+.bp
+Graphics
+raygui.h
